@@ -1,0 +1,14 @@
+[2024-05-01 09:15:23] INFO: User admin logged in from 192.168.1.105
+[2024-05-01 09:16:01] DENY: SSH brute force attempt from 203.0.113.17
+[2024-05-01 09:16:02] DENY: SSH brute force attempt from 203.0.113.17
+[2024-05-01 09:16:03] DENY: SSH brute force attempt from 203.0.113.17
+[2024-05-01 10:30:15] INFO: Backup completed successfully
+[2024-05-01 11:45:22] WARNING: Multiple failed login attempts from 10.0.0.5
+[2024-05-01 12:15:30] INFO: Database connection established
+[2024-05-01 14:20:45] DENY: Port scan detected from 203.0.113.17
+[2024-05-01 15:10:10] INFO: Firewall rule updated
+[2024-05-01 16:05:25] CRITICAL: Database injection attempt blocked
+[2024-05-01 17:30:40] INFO: Security scan completed
+[2024-05-01 18:45:55] DENY: Malicious file upload attempt
+[2024-05-01 19:20:05] INFO: System backup initiated
+[2024-05-01 20:15:15] WARNING: Unusual network traffic detected
